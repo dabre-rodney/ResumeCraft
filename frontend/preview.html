@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Resume Preview | ResumeCraft</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header class="navbar">
+      <div class="logo">ResumeCraft.</div>
+      <a href="index.html" class="nav-button">Back to Home</a>
+    </header>
+
+    <main class="preview-container">
+      <div class="preview-heading">
+        <h1>Your Resume</h1>
+        <p>Review your resume before downloading.</p>
+
+        <button class="download-btn" onclick="window.print()">
+          Download PDF
+        </button>
+      </div>
+
+      <!-- Resume Document -->
+      <div class="resume-document" id="resumeDocument">
+        <!-- Personal Information -->
+        <section class="resume-header">
+          <h1 id="fullName">Your Name</h1>
+
+          <p id="contactInfo"></p>
+        </section>
+
+        <!-- Professional Summary -->
+        <section class="resume-section" id="summarySection">
+          <h2>Professional Summary</h2>
+
+          <p id="summary"></p>
+        </section>
+
+        <!-- Education -->
+        <section class="resume-section" id="educationSection">
+          <h2>Education</h2>
+
+          <h3 id="degree"></h3>
+
+          <p id="institution"></p>
+
+          <p id="educationDetails"></p>
+        </section>
+
+        <!-- Work Experience -->
+        <section class="resume-section" id="experienceSection">
+          <h2>Work Experience</h2>
+
+          <h3 id="jobTitle"></h3>
+
+          <p id="company"></p>
+
+          <p id="duration"></p>
+
+          <p id="responsibilities"></p>
+        </section>
+
+        <!-- Projects -->
+        <section class="resume-section" id="projectsSection">
+          <h2>Projects</h2>
+
+          <h3 id="projectName"></h3>
+
+          <p id="technologies"></p>
+
+          <p id="projectDescription"></p>
+        </section>
+
+        <!-- Skills -->
+        <section class="resume-section" id="skillsSection">
+          <h2>Skills</h2>
+
+          <p>
+            <strong>Technical Skills:</strong>
+            <span id="technicalSkills"></span>
+          </p>
+
+          <p><strong>Soft Skills:</strong> <span id="softSkills"></span></p>
+        </section>
+
+        <!-- Certifications -->
+        <section class="resume-section" id="certificationsSection">
+          <h2>Certifications</h2>
+
+          <h3 id="certification"></h3>
+
+          <p id="certificationDetails"></p>
+        </section>
+      </div>
+    </main>
+
+    <script src="preview.js"></script>
+  </body>
+</html>

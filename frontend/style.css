@@ -1,0 +1,472 @@
+
+/* General Settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #222222;
+    line-height: 1.6;
+}
+
+/* Navigation Bar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #555555;
+    font-size: 14px;
+}
+
+.nav-button,
+.primary-button {
+    background-color: #222222;
+    color: white;
+    border: none;
+    padding: 13px 22px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.nav-button:hover,
+.primary-button:hover {
+    background-color: #444444;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 110px 20px 120px;
+}
+
+.tagline {
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #777777;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 22px;
+}
+
+.hero h1 span {
+    color: #777777;
+}
+
+.hero-description {
+    max-width: 600px;
+    margin: 0 auto 30px;
+    color: #666666;
+    font-size: 16px;
+}
+
+.small-text {
+    margin-top: 18px;
+    font-size: 12px;
+    color: #999999;
+}
+
+/* Features Section */
+.features {
+    padding: 80px 8%;
+    background-color: #f8f8f8;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    font-size: 30px;
+}
+
+.feature-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.feature-card {
+    background-color: white;
+    padding: 30px;
+    border: 1px solid #eeeeee;
+    border-radius: 6px;
+}
+
+.feature-card h3 {
+    margin-bottom: 12px;
+    font-size: 18px;
+}
+
+.feature-card p {
+    color: #666666;
+    font-size: 14px;
+}
+
+/* About Section */
+.about {
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.about h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.about p {
+    color: #666666;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 25px;
+    border-top: 1px solid #eeeeee;
+    color: #888888;
+    font-size: 13px;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 18px 5%;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .hero {
+        padding: 80px 20px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .feature-container {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h2 {
+        font-size: 25px;
+    }
+
+}
+
+/* Resume Form Page */
+
+.form-heading {
+    text-align: center;
+    padding: 65px 20px 35px;
+}
+
+.form-heading h1 {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.form-heading p:last-child {
+    color: #666666;
+}
+
+/* Form Container */
+
+.resume-form-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px 25px 80px;
+}
+
+/* Form Sections */
+
+.form-section {
+    background-color: #ffffff;
+    border: 1px solid #e8e8e8;
+    border-radius: 7px;
+    padding: 30px;
+    margin-bottom: 25px;
+}
+
+.form-section h2 {
+    font-size: 19px;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #eeeeee;
+}
+
+/* Input Grid */
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #dddddd;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #555555;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+/* Submit Button */
+
+.form-submit {
+    text-align: center;
+    margin-top: 35px;
+}
+
+.form-submit button {
+    padding: 15px 35px;
+    font-size: 15px;
+}
+
+.form-submit p {
+    font-size: 12px;
+    color: #888888;
+    margin-top: 15px;
+}
+
+/* Mobile Design */
+
+@media (max-width: 600px) {
+
+    .form-heading h1 {
+        font-size: 30px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-section {
+        padding: 20px;
+    }
+
+    .resume-form-container {
+        padding: 15px;
+    }
+
+}
+a.nav-button,
+a.primary-button {
+    display: inline-block;
+    text-decoration: none;
+}
+
+
+/* ============================= */
+/* RESUME PREVIEW PAGE */
+/* ============================= */
+
+.preview-container {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+.preview-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.preview-heading h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+    color: #111;
+}
+
+.preview-heading p {
+    color: #666;
+    font-size: 15px;
+}
+
+/* Resume Document */
+
+.resume-document {
+    max-width: 800px;
+    min-height: 1000px;
+    margin: 0 auto;
+    padding: 55px 65px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.06);
+    color: #222;
+    font-family: Arial, sans-serif;
+}
+
+/* Resume Header */
+
+.resume-header {
+    text-align: center;
+    padding-bottom: 25px;
+    border-bottom: 2px solid #222;
+}
+
+.resume-header h1 {
+    font-size: 30px;
+    margin-bottom: 12px;
+    color: #111;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.resume-header p {
+    font-size: 13px;
+    color: #555;
+    line-height: 1.8;
+}
+
+/* Resume Sections */
+
+.resume-section {
+    margin-top: 28px;
+}
+
+.resume-section h2 {
+    font-size: 17px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #111;
+    border-bottom: 1px solid #999;
+    padding-bottom: 7px;
+    margin-bottom: 13px;
+}
+
+.resume-section h3 {
+    font-size: 15px;
+    color: #222;
+    margin-bottom: 6px;
+}
+
+.resume-section p {
+    font-size: 13px;
+    line-height: 1.7;
+    color: #444;
+    margin-bottom: 5px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .preview-container {
+        margin: 25px auto;
+        padding: 10px;
+    }
+
+    .resume-document {
+        padding: 30px 22px;
+    }
+
+    .resume-header h1 {
+        font-size: 23px;
+    }
+
+    .preview-heading h1 {
+        font-size: 26px;
+    }
+
+}
+
+/* Print Layout */
+
+@media print {
+
+    body {
+        background: #fff;
+    }
+
+    .navbar,
+    .preview-heading {
+        display: none;
+    }
+
+    .preview-container {
+        margin: 0;
+        padding: 0;
+        max-width: none;
+    }
+
+    .resume-document {
+        max-width: none;
+        min-height: auto;
+        border: none;
+        box-shadow: none;
+        padding: 0;
+    }
+
+}
+
+
+/* Download PDF Button */
+
+.download-btn {
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: #111;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.download-btn:hover {
+    background: #333;
+}
+
